@@ -345,7 +345,7 @@ fbq('track', 'PageView');
 <div class="stick"><div><b>$397</b><small>pago único</small></div><a class="btn pay" href="#">Quiero mi acceso</a></div>
 <script>
   // ---- Configuración (cambiar aquí) ----
-  var LINK_PAGO = ""; // Aquí va el Payment Link de Stripe de $397 en un pago. Se pega entre las comillas.
+  var LINK_PAGO = "https://buy.stripe.com/4gMeVfc441sHbCQ75lfQI1t"; // Aquí va el Payment Link de Stripe de $397 en un pago. Se pega entre las comillas.
   // --------------------------------------
   // Todos los botones de compra toman su enlace de LINK_PAGO. Mientras esté vacío, el clic no hace nada.
   document.querySelectorAll("a.pay").forEach(function (a) {
