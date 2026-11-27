@@ -294,7 +294,7 @@ fbq('track', 'PageView');
   <section class="block alt"><div class="wrap center">
     <h2>Cómo <em>funciona</em></h2>
     <div class="steps" style="margin-top:64px">
-      <div class="step"><b>1</b><h3>Nos escribes por WhatsApp</h3><p>Después de tu pago nos escribes por WhatsApp al <a href="https://wa.me/541133994714" target="_blank" rel="noopener">+54 11 3399 4714</a> con el correo que usaste al pagar. Una persona del equipo te envía por ahí el acceso a Skool, y ahí están los adiestramientos.</p></div>
+      <div class="step"><b>1</b><h3>Nos escribes por WhatsApp</h3><p>Después de tu pago <a href="https://wa.me/541133994714" target="_blank" rel="noopener">nos escribes por WhatsApp</a> con el correo que usaste al pagar. Una persona del equipo te envía por ahí el acceso a Skool, y ahí están los adiestramientos.</p></div>
       <div class="step"><b>2</b><h3>Empiezas por dentro</h3><p>Lo primero que Gianie recomienda ver es Sanidad interior. Después siguen Detener el scroll, Optimiza tu perfil y Formatos de contenido.</p></div>
       <div class="step"><b>3</b><h3>Avanzas a tu ritmo</h3><p>Ves un video, lo aplicas en tu cuenta y pasas al próximo. No hay horarios, entras cuando tú puedas.</p></div>
     </div>
