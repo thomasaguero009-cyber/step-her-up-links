@@ -73,14 +73,14 @@ fbq('track', 'PageView');
   <p class="pie-derechos" style="text-align:center;font-size:12.5px;line-height:1.5;opacity:.7;color:inherit;margin:0;padding:44px 16px 38px">© 2025 – 2026 Step Her Up™. Todos los derechos reservados.</p>
 </div>
 <script>
-  // Meta Pixel: compra del acceso al contenido grabado ($397). Se envía una sola vez por navegador para no contar recargas.
+  // Meta Pixel: compra del acceso al contenido grabado ($497). Se envía una sola vez por navegador para no contar recargas.
   (function () {
     var enviado = false;
     try { enviado = localStorage.getItem("shu_compra_enviada") === "1"; } catch (e) {}
     if (enviado) return;
     try {
       if (typeof fbq === "function") {
-        fbq("track", "Purchase", { value: 397.00, currency: "USD", content_name: "Acceso al contenido grabado" });
+        fbq("track", "Purchase", { value: 497.00, currency: "USD", content_name: "Acceso al contenido grabado" });
         try { localStorage.setItem("shu_compra_enviada", "1"); } catch (e) {}
       }
     } catch (e) {}
