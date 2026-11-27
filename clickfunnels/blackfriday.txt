@@ -143,6 +143,7 @@ fbq('track', 'PageView');
   .step{ border-top:2px solid var(--oro); padding-top:20px; }
   .step b{ display:inline-block; font-family:var(--cond); font-weight:700; font-size:52px; line-height:1; letter-spacing:.06em; padding-bottom:.08em; }
   .step h3{ font-size:24px; margin:8px 0 8px; } .step p{ margin:0; font-size:15.5px; color:var(--muted); line-height:1.65; }
+.step p a{ color:#e6c477; font-weight:700; text-decoration:none; border-bottom:1px solid rgba(230,196,119,.55); }
 
   /* testimonios y capturas */
   .quotes{ display:grid; grid-template-columns:1fr 1fr; gap:56px 64px; max-width:940px; margin:64px auto 0; text-align:left; }
@@ -293,7 +294,7 @@ fbq('track', 'PageView');
   <section class="block alt"><div class="wrap center">
     <h2>Cómo <em>funciona</em></h2>
     <div class="steps" style="margin-top:64px">
-      <div class="step"><b>1</b><h3>Te llega el acceso</h3><p>Después de tu pago te llega al correo el acceso al contenido. Entras a Skool y ahí están los adiestramientos.</p></div>
+      <div class="step"><b>1</b><h3>Nos escribes por WhatsApp</h3><p>Después de tu pago nos escribes por WhatsApp al <a href="https://wa.me/541133994714" target="_blank" rel="noopener">+54 11 3399 4714</a> con el correo que usaste al pagar. Una persona del equipo te envía por ahí el acceso a Skool, y ahí están los adiestramientos.</p></div>
       <div class="step"><b>2</b><h3>Empiezas por dentro</h3><p>Lo primero que Gianie recomienda ver es Sanidad interior. Después siguen Detener el scroll, Optimiza tu perfil y Formatos de contenido.</p></div>
       <div class="step"><b>3</b><h3>Avanzas a tu ritmo</h3><p>Ves un video, lo aplicas en tu cuenta y pasas al próximo. No hay horarios, entras cuando tú puedas.</p></div>
     </div>
