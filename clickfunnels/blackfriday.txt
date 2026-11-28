@@ -287,7 +287,7 @@ fbq('track', 'PageView');
     <p class="eyebrow">Quién enseña</p>
     <h2>Gianie <em>Milet</em></h2>
     <p class="sub">Gianie es estratega de posicionamiento y crecimiento para mujeres profesionales en Puerto Rico.</p>
-    <p class="dato">Más de 70 mujeres acompañadas.</p>
+    <p class="dato">Más de 100 mujeres acompañadas.</p>
     <p class="sub" style="margin-top:0">En estos adiestramientos enseña lo que ella misma hace en su cuenta.</p>
   </div></section>
 
